@@ -36,7 +36,7 @@ em{font-style:normal;color:var(--deep)}
 
 /* 폰 틀 */
 .phone{position:relative;width:min(66vw,270px);aspect-ratio:9/16;margin:0 auto;border:7px solid var(--ink);border-radius:34px;overflow:hidden;background:#F4F7F7;box-shadow:0 24px 50px rgba(25,44,57,.2)}
-.phone.short{aspect-ratio:720/1034}
+.phone.short{aspect-ratio:720/927}
 .phone img,.phone video{width:100%;height:100%;object-fit:cover;object-position:top}
 
 /* Hero 연출: 콘텐츠 카드 3종이 홈 화면으로 차례로 모인다 */
@@ -85,7 +85,7 @@ em{font-style:normal;color:var(--deep)}
 .av{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-size:16px;font-weight:700;color:#fff;background:var(--mint)}
 .av.me{background:var(--coral)}
 .join{font-size:14px;font-weight:700;color:var(--coral);text-align:center;margin-top:6px}
-.join:before{content:"↓ "}
+.join:before{content:""}
 .js .duo .who,.js .duo .join{opacity:0;transition:opacity .6s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
 .js .duo .who.l{transform:translateX(-36px)}.js .duo .who.r{transform:translateX(36px);transition-delay:.5s}
 .js .duo .join{transition-delay:1.1s}
@@ -110,10 +110,10 @@ em{font-style:normal;color:var(--deep)}
 /* 검색: 실제 검색 화면을 가렸다가, 입력하듯 검색어를 드러내고 결과를 보여 준다 */
 .search{position:relative;width:100%;height:100%}
 .mask{position:absolute;background:#fff;pointer-events:none;opacity:0}
-.mask.q{left:14%;top:10.8%;width:30%;height:5.6%;transform-origin:right center}
-.mask.r{left:0;top:17.9%;width:100%;height:82.1%;background:#FAFCFB}
-.search.anim.in .mask.q{animation:type 6.5s steps(3,end) infinite}
-.search.anim.in .mask.r{animation:results 6.5s ease infinite}
+.mask.q{left:14%;top:10.8%;width:30%;height:6%;transform-origin:right center}
+.mask.r{left:0;top:18.6%;width:100%;height:81.4%;background:#FAFCFB}
+.search.anim.in .mask.q{left:14%;top:10.8%;width:30%;height:6%;transform-origin:right center}
+.search.anim.in .mask.r{left:0;top:18.6%;width:100%;height:81.4%;background:#FAFCFB}
 @keyframes type{0%,14%{opacity:1;transform:scaleX(1)}30%,100%{opacity:1;transform:scaleX(0)}}
 @keyframes results{0%,34%{opacity:1}44%,92%{opacity:0}100%{opacity:1}}
 
