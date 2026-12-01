@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>기억해 | 발견은 여기저기서, 기억은 한곳에서</title>
+<meta name="description" content="캡처해도, 공유해도. 기억하고 싶은 것만 골라 한곳에 모으고 필요할 때 다시 찾는 앱, 기억해.">
+<meta name="theme-color" content="#EAF7F4">
+<link rel="icon" href="media/icon.png">
+<link rel="stylesheet" href="landing.css">
+</head>
+<body>
+
+<header class="top" id="top">
+  <a class="logo" href="#hero" aria-label="기억해"><img src="media/icon.png" alt="" width="32" height="32">기억해</a>
+  <a class="dl js-play" href="https://play.google.com/store/apps/details?id=com.rememberai.app&referrer=utm_source%3Dmeta%26utm_medium%3Dpaid_social%26utm_campaign%3Drememberai_v2%26utm_content%3Dlanding">다운로드</a>
+</header>
+
+<main>
+
+<!-- Hero : 광고 A/B/C/D에 따라 문구가 바뀐다 (landing.js) -->
+<section class="hero" id="hero">
+  <p class="eyebrow" data-v="eyebrow">분명 저장했는데, 어디에 저장했더라?</p>
+  <h1 data-v="h1">발견은 여기저기서.<br><em>기억은 한곳에서.</em></h1>
+  <p class="lead" data-v="lead">캡처해도, 공유해도. 기억하고 싶은 것만 골라 담으면 정리는 기억해가 합니다.</p>
+  <a class="play js-play" href="https://play.google.com/store/apps/details?id=com.rememberai.app&referrer=utm_source%3Dmeta%26utm_medium%3Dpaid_social%26utm_campaign%3Drememberai_v2%26utm_content%3Dlanding">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3.5v17a1 1 0 0 0 1.5.86l14.6-8.5a1 1 0 0 0 0-1.72L5.5 2.64A1 1 0 0 0 4 3.5z"/></svg>
+    Google Play에서 받기</a>
+  <p class="fine" data-v="fine">Android · 무료로 시작 · iPhone 버전은 준비 중이에요</p>
+
+  <div class="stage anim" id="heroStage" aria-hidden="true">
+    <div class="phone"><img src="media/home.jpg" alt="" width="720" height="1280"></div>
+    <figure class="fly f1"><img src="media/p_brunch.jpg" alt=""><figcaption>캡처한 맛집</figcaption></figure>
+    <figure class="fly f2"><img src="media/p_hanok.jpg" alt=""><figcaption>공유한 여행지</figcaption></figure>
+    <figure class="fly f3"><img src="media/p_knit.jpg" alt=""><figcaption>사고 싶은 것</figcaption></figure>
+  </div>
+</section>
+
+<div id="sections">
+
+<section class="sec" data-key="select">
+  <p class="no"><b></b>선택</p>
+  <h2>캡처했다고 전부<br>기억할 필요는 없으니까.</h2>
+  <p class="body">스크린샷을 찍으면 <strong>‘기억할까요?’</strong>가 떠요. 기억하고 싶은 것만 <strong>기억하기</strong>를 눌러 골라 담으세요.</p>
+  <div class="demo"><div class="phone"><video class="clip" muted playsinline loop preload="none" poster="media/select.jpg" src="media/select.mp4"></video></div></div>
+  <p class="cap">실제 Android 화면 · ‘캡처할 때마다 묻기’(기본 설정) 기준이에요. 캡처 저장 방식은 설정에서 바꿀 수 있어요.</p>
+</section>
+
+<section class="sec" data-key="share">
+  <p class="no"><b></b>공유</p>
+  <h2>친구에게 보내듯,<br>기억해에도.</h2>
+  <p class="body">보던 앱에서 <strong>공유</strong>를 누르고 공유 메뉴에서 <strong>기억해</strong>를 고르면 링크나 이미지가 저장돼요.</p>
+  <div class="demo"><div class="phone"><video class="clip" muted playsinline loop preload="none" poster="media/share.jpg" src="media/share.mp4"></video></div></div>
+  <p class="cap">실제 Android 공유 메뉴 · 내가 직접 보낸 것만 저장하고, 대화방이나 DM을 자동으로 읽지 않아요</p>
+</section>
+
+<section class="sec" data-key="organize">
+  <p class="no"><b></b>정리</p>
+  <h2>선택은 내가,<br>정리는 알아서.</h2>
+  <p class="body">AI가 제목과 요약, 태그를 정리하고 <strong>먹을 곳 · 갈 곳 · 행사·일정 · 살 것</strong> 폴더에 넣어 줘요.</p>
+  <div class="demo"><div class="phone"><video class="clip" muted playsinline loop preload="none" poster="media/organize.jpg" src="media/organize.mp4"></video></div></div>
+  <p class="cap">실제 앱 화면 · 홈 → 먹을 곳 폴더 → AI가 정리한 기억</p>
+</section>
+
+<section class="sec" data-key="map">
+  <p class="no"><b></b>활용</p>
+  <h2>오늘은 내가<br>가고 싶었던 곳으로.</h2>
+  <p class="body">저장한 가게와 여행지가 <strong>지도에 핀</strong>으로 모여요. 근처에 가고 싶었던 곳이 있는지 바로 보세요.</p>
+  <div class="demo"><div class="phone"><div class="map anim"><img src="media/map.jpg" alt="기억해 지도 화면. 저장한 장소 세 곳이 서울 지도에 핀으로 표시되어 있다." width="720" height="1280" loading="lazy">
+    <i class="pin p1"></i><i class="pin p2"></i><i class="pin p3"></i></div></div></div>
+  <p class="cap">실제 앱 지도 화면 · 장소가 확인된 기억만 지도에 표시돼요</p>
+</section>
+
+<section class="sec" data-key="search">
+  <p class="no"><b></b>찾기</p>
+  <h2>그때 저장한 거,<br>다시 찾아볼까?</h2>
+  <p class="body">기억나는 단어 하나면 돼요. 저장해 둔 기억에서 바로 찾아 줘요.</p>
+  <div class="demo"><div class="phone short"><div class="search anim"><img src="media/search.jpg" alt="기억해 검색 화면. ‘제주’를 검색하자 저장해 둔 바다 산책길 기억이 나온다." width="720" height="1034" loading="lazy">
+    <i class="mask q"></i><i class="mask r"></i></div></div></div>
+  <p class="cap">실제 앱 검색 화면(미리보기용 샘플 기억) · ‘AI에게 물어보기’는 Free 요금제에서 월 3회</p>
+</section>
+
+<section class="sec tg" data-key="together">
+  <p class="no"><b></b>Together <span class="paid">유료 요금제</span></p>
+  <h2>혼자 기억하고 싶은 것도,<br>함께 기억하고 싶은 것도.</h2>
+  <p class="body">연인·친구·가족과 쓰는 <strong>우리만의 공간</strong>. 각자 발견한 것을 공간에 공유하면, 같은 <strong>우리 기억</strong>에 모여 구성원이 함께 봐요.</p>
+  <div class="duo anim" aria-label="두 사람이 각자 공유한 기억이 같은 공간에 모이는 모습">
+    <div class="who l"><span class="av">지</span><p><b>지우가 발견한 곳</b><img src="media/tg_row_jiu.png" alt="우리 기억 · 지우: 별마루 캠핑장" width="661" height="159" loading="lazy"></p></div>
+    <div class="who r"><span class="av me">민</span><p><b>내가 발견한 곳</b><img src="media/tg_row_me.png" alt="우리 기억 · 나: 오후소행성 브런치" width="661" height="159" loading="lazy"></p></div>
+    <p class="join">같은 공간 ‘우리 주말에 가볼 곳’에서 함께 확인</p>
+  </div>
+  <div class="demo"><div class="phone"><video class="clip" muted playsinline loop preload="none" poster="media/together.jpg" src="media/together.mp4"></video></div></div>
+  <p class="cap">실제 앱 화면(한 사람의 휴대폰에서 본 공동 공간) · Together는 유료 요금제이며 결제자를 포함해 최대 4명이 함께 써요. 원본 캡처와 개인 메모는 공유되지 않아요. 요금은 Google Play에 표시된 금액을 확인하세요.</p>
+</section>
+
+</div>
+
+<section class="cta" id="cta">
+  <img src="media/icon.png" alt="" width="84" height="84">
+  <h2 data-v="cta">오늘 발견한 좋은 것부터,<br><em>기억해.</em></h2>
+  <a class="play js-play" href="https://play.google.com/store/apps/details?id=com.rememberai.app&referrer=utm_source%3Dmeta%26utm_medium%3Dpaid_social%26utm_campaign%3Drememberai_v2%26utm_content%3Dlanding">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3.5v17a1 1 0 0 0 1.5.86l14.6-8.5a1 1 0 0 0 0-1.72L5.5 2.64A1 1 0 0 0 4 3.5z"/></svg>
+    Google Play에서 받기</a>
+  <p class="fine">Android · 무료로 시작 · iPhone 버전은 준비 중이에요</p>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>화면은 실제 앱을 테스트 계정과 가상의 기억으로 촬영했어요. 가게·장소 이름은 실제와 관계없는 예시예요.</p>
+  <p><strong>어텀컴퍼니</strong> · 기억해(RememberAI)</p>
+  <p class="links"><a href="https://autumncompany.github.io/rememberai-privacy.html">개인정보처리방침</a><a href="https://autumncompany.github.io/rememberai-terms.html">이용약관</a></p>
+</footer>
+
+<script src="landing.js"></script>
+</body>
+</html>
