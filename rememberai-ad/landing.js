@@ -51,7 +51,9 @@
   // Google Play 링크: 광고 구분값을 Play 설치 referrer로 넘긴다.
   var content = clean(q.get('utm_content'), v ? v.toUpperCase() : 'landing');
   var campaign = clean(q.get('utm_campaign'), 'rememberai_v2');
-  var ref = 'utm_source=meta&utm_medium=paid_social&utm_campaign=' + campaign + '&utm_content=' + content;
+  var source = clean(q.get('utm_source'), 'meta');          // 프로필 링크는 ?utm_source=instagram&utm_medium=profile
+  var medium = clean(q.get('utm_medium'), 'paid_social');
+  var ref = 'utm_source=' + source + '&utm_medium=' + medium + '&utm_campaign=' + campaign + '&utm_content=' + content;
   var play = 'https://play.google.com/store/apps/details?id=com.rememberai.app&referrer=' + encodeURIComponent(ref);
   d.querySelectorAll('.js-play').forEach(function (a) { a.href = play; });
 
